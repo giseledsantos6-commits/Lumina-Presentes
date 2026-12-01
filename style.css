@@ -52,7 +52,7 @@ ul { list-style: none; }
 .section.alt { background: var(--rosa-claro); }
 .section h2 { text-align: center; font-size: 2rem; margin-bottom: 24px; color: var(--rosa); }
 .center { text-align: center; margin-bottom: 20px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
 .cards3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 
 /* ===== Filtros ===== */
@@ -63,8 +63,7 @@ ul { list-style: none; }
 /* ===== Produtos ===== */
 .card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.08); transition: transform .25s; text-align: center; }
 .card:hover { transform: translateY(-6px); }
-.card .img { aspect-ratio: 4 / 3; overflow: hidden; background: linear-gradient(135deg, var(--rosa-claro), #fff3d1); }
-.card .img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .img { font-size: 4rem; padding: 30px 0; background: linear-gradient(135deg, var(--rosa-claro), #fff3d1); }
 .card .body { padding: 16px; }
 .card .tag { font-size: .8rem; color: var(--dourado); font-weight: 600; text-transform: uppercase; }
 .card h3 { margin: 4px 0; font-size: 1.05rem; }
@@ -87,7 +86,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--r
 .close { background: none; border: none; font-size: 1.4rem; cursor: pointer; }
 .cart-items { flex: 1; overflow-y: auto; padding: 16px 20px; }
 .item { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #f2e4ea; }
-.item .foto { width: 50px; height: 50px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
+.item .emoji { font-size: 1.8rem; }
 .item .nome { flex: 1; font-size: .95rem; }
 .qty { display: flex; align-items: center; gap: 6px; }
 .qty button { width: 26px; height: 26px; border-radius: 50%; border: none; background: var(--rosa-claro); color: var(--rosa); font-weight: 700; cursor: pointer; transition: .2s; }
