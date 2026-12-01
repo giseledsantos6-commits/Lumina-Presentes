@@ -52,7 +52,7 @@ ul { list-style: none; }
 .section.alt { background: var(--rosa-claro); }
 .section h2 { text-align: center; font-size: 2rem; margin-bottom: 24px; color: var(--rosa); }
 .center { text-align: center; margin-bottom: 20px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; }
 .cards3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 
 /* ===== Filtros ===== */
