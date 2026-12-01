@@ -1,8 +1,8 @@
 /* ===== Dados dos produtos ===== */
 const produtos = [
-  { id: 1, nome: "Perfume Floral Aurora 100ml", cat: "Perfumes", publico: "Adulto", preco: 189.90, imagem: "img/floral.jpeg" },
-  { id: 2, nome: "Perfume Amadeirado Noir 100ml", cat: "Perfumes", publico: "Adulto", preco: 219.90, imagem: "img/amadeirado.jpeg" },
-  { id: 3, nome: "Batom Cremoso Rosé", cat: "Maquiagem", publico: "Adulto", preco: 39.90, imagem: "img/batom.jpeg" },
+  { id: 1, nome: "Perfume Floral Aurora 100ml", cat: "Perfumes", publico: "Adulto", preco: 189.90, emoji: "🌺" },
+  { id: 2, nome: "Perfume Amadeirado Noir 100ml", cat: "Perfumes", publico: "Adulto", preco: 219.90, emoji: "🖤" },
+  { id: 3, nome: "Batom Cremoso Rosé", cat: "Maquiagem", publico: "Adulto", preco: 39.90, emoji: "💄" },
   { id: 4, nome: "Paleta de Sombras Dourada", cat: "Maquiagem", publico: "Adulto", preco: 79.90, emoji: "🎨" },
   { id: 5, nome: "Creme Hidratante Facial", cat: "Cuidados", publico: "Adulto", preco: 64.90, emoji: "🧴" },
   { id: 6, nome: "Sabonete Líquido de Lavanda", cat: "Cuidados", publico: "Adulto", preco: 24.90, emoji: "💜" },
@@ -37,7 +37,7 @@ function aviso(texto) {
 function cardProduto(p) {
   return `
     <article class="card">
-      <div class="img"><img src="${p.imagem}" alt="${p.nome}" loading="lazy"></div>
+      <div class="img">${p.emoji}</div>
       <div class="body">
         <span class="tag">${p.cat}</span>
         <h3>${p.nome}</h3>
@@ -82,7 +82,7 @@ function atualizarCarrinho() {
       const p = produtos.find(x => x.id === i.id);
       return `
         <div class="item">
-          <img class="foto" src="${p.imagem}" alt="${p.nome}">
+          <span class="emoji">${p.emoji}</span>
           <div class="nome">${p.nome}<br><strong>${moeda(p.preco * i.qtd)}</strong></div>
           <div class="qty">
             <button data-menos="${i.id}">−</button>
