@@ -10,7 +10,7 @@ const firebaseConfig = {
     appId: "1:539692019866:web:91676281ec96c0a8446f23"
 };
 
-const chaveRecaptcha = "6LfmSkIuAAAAAHtQKoI1k9SDooqK_UyqRnunv_eiA";
+const chaveRecaptcha = "6LfmSkIuAAAAAHtQKoI1k9SDooqK_UyqRnunv_ei";
 
 let conversa;
 let carregado = false;
