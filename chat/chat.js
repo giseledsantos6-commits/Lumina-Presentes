@@ -87,8 +87,9 @@ async function iniciarIA() {
     );
 
     const {
-        initializeAppCheck,
-        ReCaptchaEnterpriseProvider
+    initializeAppCheck,
+    ReCaptchaEnterpriseProvider,
+    getToken
     } = await import(
         "https://www.gstatic.com/firebasejs/13.4.0/firebase-app-check.js"
     );
@@ -103,10 +104,20 @@ async function iniciarIA() {
 
     const app = initializeApp(firebaseConfig);
 
-    initializeAppCheck(app, {
-        provider: new ReCaptchaEnterpriseProvider(chaveRecaptcha),
-        isTokenAutoRefreshEnabled: true
-    });
+    const appCheck = initializeAppCheck(app, {
+    provider: new ReCaptchaEnterpriseProvider(chaveRecaptcha),
+    isTokenAutoRefreshEnabled: true
+});
+
+// TESTAR A VALIDAÇÃO DO APP CHECK
+
+try {
+    await getToken(appCheck, true);
+    console.log("App Check validado com sucesso!");
+} catch (erro) {
+    console.error("Falha na validação do App Check:", erro);
+    throw erro;
+}
 
     const ai = getAI(app, {
         backend: new GoogleAIBackend()
